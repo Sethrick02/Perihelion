@@ -1,13 +1,14 @@
 [workspace]
+resolver = "3"
 members = [
-	"perihelion_core"
+	"perihelion_core",
 	"perihelion_cli"
 ]
 
 [profile.release]
-opt-level = 3		// Maximize speed
-lto = true		// Link Time Optimization
-codegen-units = 1	// Better optimization at cost of compile time
-panic = 'abort'		// Crash immediately on critical error
+opt-level = 3		# Maximize speed
+lto = true		# Link Time Optimization
+codegen-units = 1	# Better optimization at cost of compile time
+panic = 'abort'		# Crash immediately on critical error
 
 
